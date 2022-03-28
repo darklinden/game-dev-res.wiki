@@ -1,10 +1,9 @@
 # TiledMap 瓦片地图
 
+
 ## Cocos Creator Support
 
-### TileMap Editor Version
-
-<https://docs.cocos.com/creator/manual/zh/asset/tiledmap.html>
+* TileMap Editor Version <https://docs.cocos.com/creator/manual/zh/asset/tiledmap.html>
 
 ```txt
 瓦片图资源是由 Tiled 编辑器 所导出的数据格式。
@@ -17,19 +16,19 @@ v2.1 及以下 v1.0.0
 
 ## Editor
 
-工具来源 <https://github.com/mapeditor/tiled/releases>
+* 工具来源 <https://github.com/mapeditor/tiled/releases>
 
-[mac版 Tiled-1.4.3-macos.zip](https://github.com/mapeditor/tiled/releases?page=2#:~:text=Tiled%2D1.4.3%2Dmacos.zip)
+* [mac版 Tiled-1.4.3-macos.zip](https://github.com/mapeditor/tiled/releases?page=2#:~:text=Tiled%2D1.4.3%2Dmacos.zip)
 
-[windows版 Tiled-1.4.3-win64.msi](https://github.com/mapeditor/tiled/releases/download/v1.4.3/Tiled-1.4.3-win64.msi)
+* [windows版 Tiled-1.4.3-win64.msi](https://github.com/mapeditor/tiled/releases/download/v1.4.3/Tiled-1.4.3-win64.msi)
 
 ## Tiled Editor 文档
 
-<https://doc.mapeditor.org/en/stable/>
+* <https://doc.mapeditor.org/en/stable/>
 
 ## Api
 
-<https://docs.cocos.com/creator/api/zh/#/docs/3.4/zh/tiledmap/Class/TiledMap>
+* Cocos Creator 3.4 TiledMap文档 <https://docs.cocos.com/creator/api/zh/#/docs/3.4/zh/tiledmap/Class/TiledMap>
 
 ## 素材
 
